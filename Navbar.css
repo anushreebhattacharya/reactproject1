@@ -1,0 +1,47 @@
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 120px;
+    color: white;
+    flex-wrap: wrap; /* Prevents breaking on smaller screens */
+}
+
+.nav-logo {
+    font-family: 'Outfit', sans-serif; /* Ensures font loads correctly */
+    font-size: 42px;
+    font-weight: 500;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    font-size: 18px;
+    gap: 90px;
+    padding: 0; /* Remove default ul padding */
+    margin: 0; /* Remove default ul margin */
+}
+
+.nav-menu li {
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.nav-menu li:hover {
+    color: #ff9800; /* Example hover effect */
+}
+
+.nav-contact {
+    border-radius: 50px;
+    padding: 10px 38px;
+    background: #fff;
+    color: #262626;
+    cursor: pointer;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.nav-contact:hover {
+    background: #262626;
+    color: #fff;
+}
